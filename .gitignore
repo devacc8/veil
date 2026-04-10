@@ -1,0 +1,37 @@
+# Build artifacts
+.anchor/
+.next/
+out/
+dist/
+target/
+*.rs.bk
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# Keys
+*.pem
+*.key
+id.json
+
+# OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local configs
+*.yaml
+*.yml
+
+# Logs
+*.log
+npm-debug.log*
+
+# Misc
+*.tsbuildinfo
+.yarn/
+test-ledger/
