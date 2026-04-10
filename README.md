@@ -94,6 +94,8 @@ Tracks token metadata, compliance configuration, and whitelists. Every VEIL toke
 
 🏗️ **Building for [Colosseum Frontier Hackathon](https://www.colosseum.org/)** (April–May 2026)
 
+> **Note:** Full codebase is currently in private repository. Will be open-sourced after hackathon submission.
+
 ## License
 
 MIT
